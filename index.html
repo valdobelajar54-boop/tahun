@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]> <html class="ie lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>    <html class="ie lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>    <html class="ie lt-ie9"> <![endif]-->
+<!--[if gt IE 8]> <html> <![endif]-->
+<!--[if !IE]><!--><html lang="id"><!-- <![endif]-->
+
+<head>
+	<title>Selamat Ulang Tahun</title>
+
+	<meta charset="UTF-8" />
+	<meta name="description" content="Selamat Ulang Tahun">
+	<meta name="robots" content="index, follow" />
+	<meta name="keywords" content="Ulang Tahun, Selamat">
+
+	<meta property="og:type" content="E-Greeting" />
+	<meta property="og:image" content="favicon.ico" />
+	<meta property="og:description" content="Semoga ulang tahunmu menyenangkan">
+
+	<meta name="viewport"
+		content="width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+	<meta http-equiv="X-UA-Compatible"
+		content="IE=9; IE=8; IE=7; IE=EDGE" />
+
+	<link rel="stylesheet"
+		href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/css/bootstrap.min.css">
+
+	<link rel="stylesheet" type="text/css" href="stylesheet.css">
+	<link rel="stylesheet" type="text/css" href="loading.css">
+
+	<link href='http://fonts.googleapis.com/css?family=Signika'
+		rel='stylesheet' type='text/css'>
+
+	<link rel="stylesheet/less" href="cake.less">
+
+	<script src="//cdnjs.cloudflare.com/ajax/libs/less.js/2.1.0/less.min.js"></script>
+
+	<!-- CONFETTI STYLE -->
+	<style>
+
+	#confetti-container{
+		position: fixed;
+		width: 100%;
+		height: 100%;
+		top: 0;
+		left: 0;
+		pointer-events: none;
+		overflow: hidden;
+		z-index: 9999;
+	}
+
+	.confetti{
+		position: absolute;
+		width: 10px;
+		height: 10px;
+		top: -10px;
+		opacity: 0.9;
+		animation: jatuh linear forwards;
+	}
+
+	@keyframes jatuh{
+		0%{
+			transform: translateY(-100vh) rotate(0deg);
+		}
+
+		100%{
+			transform: translateY(110vh) rotate(720deg);
+		}
+	}
+
+	</style>
+
+</head>
+
+<body>
+
+	<!-- CONFETTI -->
+	<div id="confetti-container"></div>
+
+	<div class="loading"></div>
+
+	<audio class="song" controls loop>
+        <source src="hbd.mp3"></source>
+	   Browser kamu tidak mendukung audio.
+    </audio>
+
+    <!-- Balon -->
+    <div class="balloons text-center" id="b1">
+    	<h2 style="color:#F2B300;">S</h2>
+    </div>
+
+    <div class="balloons text-center" id="b2">
+    	<h2 style="color:#0719D4;">E</h2>
+    </div>
+
+	<div class="balloons text-center" id="b3">
+    	<h2 style="color:#D14D39;">L</h2>
+    </div>
+
+	<div class="balloons text-center" id="b4">
+    	<h2 style="color:#8FAD00;">A</h2>
+    </div>
+
+	<div class="balloons text-center" id="b5">
+    	<h2 style="color:#8377E4;">M</h2>
+    </div>
+
+    <div class="balloons text-center" id="b6">
+    	<h2 style="color:#99C96A;">A</h2>
+    </div>
+
+    <div class="balloons text-center" id="b7">
+    	<h2 style="color:#20CFB4;">T</h2>
+    </div>
+
+    <img src="Balloon-Border.png" width="100%" class="balloon-border">
+
+	<div class="container">
+
+		<!-- Lampu -->
+		<div class="row">
+			<div class="col-md-2 col-xs-2 bulb-holder">
+				<div class="bulb" id="bulb_yellow"></div>
+			</div>
+
+			<div class="col-md-2 col-xs-2 bulb-holder">
+				<div class="bulb" id="bulb_red"></div>
+			</div>
+
+			<div class="col-md-2 col-xs-2 bulb-holder">
+				<div class="bulb" id="bulb_blue"></div>
+			</div>
+
+			<div class="col-md-2 col-xs-2 bulb-holder">
+				<div class="bulb" id="bulb_green"></div>
+			</div>
+
+			<div class="col-md-2 col-xs-2 bulb-holder">
+				<div class="bulb" id="bulb_pink"></div>
+			</div>
+
+			<div class="col-md-2 col-xs-2 bulb-holder">
+				<div class="bulb" id="bulb_orange"></div>
+			</div>
+		</div>
+
+		<!-- Banner -->
+		<div class="row">
+			<div class="col-md-12 text-center">
+				<img src="banner.png" class="bannar">
+			</div>
+		</div>
+
+		<!-- Kue -->
+		<div class="row cake-cover">
+			<div class="col-md-12 texr-center">
+
+				<div class="cake">
+					<div class="velas">
+						<div class="fuego"></div>
+						<div class="fuego"></div>
+						<div class="fuego"></div>
+						<div class="fuego"></div>
+						<div class="fuego"></div>
+					</div>
+
+					<div class="cobertura"></div>
+					<div class="bizcocho"></div>
+				</div>
+
+			</div>
+		</div>
+
+		<!-- Pesan -->
+		<div class="row message">
+			<div class="col-md-12">
+
+				<p>Hallo kak Melfrida...</p>
+				<p>Selamat Ulang Tahun kak</p>
+				<p>Panjang Umur</p>
+				<p>Sehat Selalu</p>
+				<p>Lancar studinya</p>
+
+				<p><strong>Semangat pelayanannya kakakkuh</strong></p>
+
+				<p>Semoga tugas cepat kelar</p>
+				<p>dosen baik hati</p>
+				<p>Semoga makin dewasa</p>
+				<p>makin bahagia</p>
+
+				<p>dan makin jarang bilang besok aja kerjainnya</p>
+				<p>Tetap semangat walaupun hidup</p>
+
+				<p>kadang lebih keras dari deadline dosen</p>
+				<p>Tetaplah semangat dan bersinar kak</p>
+				<p>maaf ya kak telat wkwkwk</p>
+
+				<p>sedikit kata dariku kak...</p>
+				<p>yang sangat pentinggggggggg.........</p>
+				<p>paling pentingggggg...........</p>
+
+				<p>intinya............</p>
+				<p>Jangan pelit pelit ya kak</p>
+				<p>okeeeeee...........</p>
+
+				<p>deal dulu kak ya.......</p>
+				<p>deal yaa..........okeeee</p>
+
+				<p>Bagi dulu sedikit</p>
+				<p>surplus kita itu kak wkwkwk</p>
+
+				<p>Jangan Marah wkwkwk...</p>
+				<p>Udah deal tadi wkwkwk</p>
+				<p>sikit aja kak 20rb wkwkwk</p>
+
+				<p>canda ya kak wkwkwk</p>
+
+				<p>Gaskanlah LPJ kita itu kak wkwkwk</p>
+				<p>Terakhir....</p>
+
+				<p><strong>Selamat Ulang Tahun kak Melfrida 🎉</strong></p>
+
+			</div>
+		</div>
+
+		<!-- Tombol -->
+		<div class="navbar navbar-fixed-bottom">
+
+			<div class="row">
+
+				<div class="col-md-6 text-center col-md-offset-3">
+
+					<button class="btn btn-primary" id="turn_on">
+						Nyalakan Lampu
+					</button>
+
+					<button class="btn btn-primary" id="play">
+						Putar Musik
+					</button>
+
+					<button class="btn btn-primary" id="bannar_coming">
+						Hias Dekorasi
+					</button>
+
+					<button class="btn btn-primary" id="balloons_flying">
+						Terbangkan Balon
+					</button>
+
+					<button class="btn btn-primary" id="cake_fadein">
+						Tampilkan Kue
+					</button>
+
+					<button class="btn btn-primary" id="light_candle">
+						Nyalakan Lilin
+					</button>
+
+					<button class="btn btn-primary" id="wish_message">
+						Ucapkan Selamat
+					</button>
+
+					<button class="btn btn-primary" id="story">
+						Pesan Untukmu
+					</button>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</div>
+
+</body>
+
+<!-- Script -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.1/js/bootstrap.min.js"></script>
+
+<script src="effect.js"></script>
+
+<!-- CONFETTI SCRIPT -->
+<script>
+
+let confettiInterval;
+
+function buatConfetti() {
+
+    const container =
+        document.getElementById("confetti-container");
+
+    const warna = [
+        "#ff0a54",
+        "#ffbe0b",
+        "#8338ec",
+        "#3a86ff",
+        "#00ff88",
+        "#ff006e",
+        "#fb5607",
+        "#ffffff"
+    ];
+
+    for (let i = 0; i < 25; i++) {
+
+        let confetti =
+            document.createElement("div");
+
+        confetti.classList.add("confetti");
+
+        confetti.style.left =
+            Math.random() * 100 + "vw";
+
+        confetti.style.backgroundColor =
+            warna[Math.floor(Math.random() * warna.length)];
+
+        confetti.style.width =
+            Math.random() * 8 + 4 + "px";
+
+        confetti.style.height =
+            Math.random() * 8 + 4 + "px";
+
+        confetti.style.borderRadius =
+            Math.random() > 0.5 ? "50%" : "0";
+
+        confetti.style.animationDuration =
+            Math.random() * 3 + 2 + "s";
+
+        confetti.style.opacity =
+            Math.random();
+
+        container.appendChild(confetti);
+
+        setTimeout(() => {
+            confetti.remove();
+        }, 5000);
+    }
+}
+
+/* Saat tombol kue ditekan */
+$("#cake_fadein").click(function () {
+
+    /* Agar tidak membuat interval berulang */
+    if (!confettiInterval) {
+
+        buatConfetti();
+
+        confettiInterval = setInterval(() => {
+
+            buatConfetti();
+
+        }, 300);
+    }
+
+});
+
+</script>
+
+</html>
